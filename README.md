@@ -3,6 +3,11 @@
 Free AI cost calculators, GPU/VRAM checkers and generators for new AI models: https://junhao-319.github.io/
 
 ## Featured tools
+- [Tesser Cost Calculator](https://junhao-319.github.io/tesser-cost-calculator/)
+- [Bleed Setup Checker](https://junhao-319.github.io/bleed-setup-checker/)
+- [Gemini Live Duplex 1 Cost Calculator](https://junhao-319.github.io/gemini-live-duplex-1-cost-calculator/)
+- [GPT-Live-1.2 Cost Calculator](https://junhao-319.github.io/gpt-live-1-2-cost-calculator/)
+- [raven-1 Cost Calculator](https://junhao-319.github.io/raven-1-cost-calculator/)
 - [Qwen-Audio-4 Cost Calculator](https://junhao-319.github.io/qwen-audio-4-cost-calculator/)
 - [wet-pixels Setup Checker](https://junhao-319.github.io/wet-pixels-setup-checker/)
 - [SubQ Savant 1.5 Cost Calculator](https://junhao-319.github.io/subq-savant-1-5-cost-calculator/)
